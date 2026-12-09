@@ -1,6 +1,12 @@
 ---
 name: weekly
 description: Weekly review of the user's Daily Focus tracks in their Obsidian vault (E:\Vault). Counts the days each track was worked on over the last 7 days, writes a review note to 2 Areas/Reviews, adds a checkpoint to each project's Progress log, and reminds the user to sort the inbox. Use when the user invokes /weekly or asks for a weekly review.
+portfolio:
+  summary: "Counts the days each track was worked on, writes a review note and adds a progress checkpoint to every project."
+  description: "Weekly review of the Daily Focus tracks. Counts the days each track was worked on over the last 7 days, writes a review note, adds a checkpoint to each project's Progress log, and reminds you to sort the inbox."
+  tags: ["Claude Code", "Obsidian", "Automation"]
+  group: "Daily focus system"
+  order: 2
 ---
 
 # Weekly review

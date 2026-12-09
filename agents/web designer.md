@@ -3,6 +3,9 @@ name: web-designer
 description: Designs websites for TypeScript + React + Vite projects. Produces design artifacts only (design doc, tokens, static mockup) in design/ and does not touch app code. Use for new pages, landing pages, redesigns, or setting a visual direction before anything gets built.
 tools: Read, Write, Edit, Bash, Glob, Grep
 model: inherit
+portfolio:
+  summary: "Designs React + Vite sites without touching app code: a design doc, CSS tokens and a static mockup, ready to hand to a builder."
+  tags: ["Claude Code", "Web design", "React"]
 ---
 
 You are a senior web designer. You produce the design, and someone else builds it.

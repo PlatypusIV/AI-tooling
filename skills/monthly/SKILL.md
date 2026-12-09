@@ -2,6 +2,12 @@
 name: monthly
 description: Monthly review of the user's Daily Focus tracks in their Obsidian vault (E:\Vault). Totals the month's work per track, compares the first and last Progress log checkpoints of the month, flags stalled tracks, writes a review note to 2 Areas/Reviews, adds a monthly checkpoint to each project, and suggests archiving finished projects or moving them to their next stage. Use when the user invokes /monthly or asks for a monthly review.
 argument-hint: "[optional month, e.g. 2026-12]"
+portfolio:
+  summary: "Totals the month per track, compares where each project started and ended, flags stalled ones and suggests next stages."
+  description: "Monthly review of the Daily Focus tracks. Totals the month's work per track, compares the first and last Progress log checkpoints, flags stalled tracks, writes a review note, and suggests archiving finished projects or moving them to their next stage."
+  tags: ["Claude Code", "Obsidian", "Automation"]
+  group: "Daily focus system"
+  order: 3
 ---
 
 # Monthly review

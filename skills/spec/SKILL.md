@@ -1,6 +1,10 @@
 ---
 name: spec
 description: Spec out a feature, user flow or system for whatever project you're working in. Runs a short interview, then writes a Markdown spec (what and why, no code) that ends with commit-sized build tasks. Use when the user asks to spec, design, plan or write up a feature, flow, system or change, or invokes /spec. If the project has its own spec skill, that one takes over.
+portfolio:
+  summary: "Interviews me about a feature, flow or system, then writes a Markdown spec (what and why, no code) that ends with commit-sized build tasks."
+  description: "Spec out a feature, user flow or system for whatever project you're working in. Runs a short interview, then writes a Markdown spec (what and why, no code) that ends with commit-sized build tasks. If the project has its own spec skill, that one takes over."
+  tags: ["Claude Code", "Spec-driven development"]
 ---
 
 # Spec a feature, flow or system

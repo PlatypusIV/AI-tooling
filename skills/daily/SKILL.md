@@ -2,6 +2,12 @@
 name: daily
 description: Daily check-in for the user's Daily Focus tracks in their Obsidian vault (E:\Vault). With no argument, opens or creates today's daily note and shows the next task for each track. With an argument like "sheep: got jumping working; body: blocked out legs", ticks those tracks in today's note with the summaries. Use when the user invokes /daily, asks to start their day, or reports what they worked on today.
 argument-hint: "[what you did, e.g. sheep: jump works; body: legs]"
+portfolio:
+  summary: "Opens today's note in my Obsidian vault, shows the next task for each focus track and ticks off what I did."
+  description: "Daily check-in for the Daily Focus tracks in an Obsidian vault. With no argument, opens or creates today's daily note and shows the next task for each track. With an argument, ticks those tracks in today's note with the summaries."
+  tags: ["Claude Code", "Obsidian", "Automation"]
+  group: "Daily focus system"
+  order: 1
 ---
 
 # Daily check-in

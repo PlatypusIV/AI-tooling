@@ -1,0 +1,18 @@
+name: Notify portfolio
+
+# Rebuilds the portfolio page (PlatypusIV/portfolio_page) so its AI tooling
+# section picks up added, removed or changed agents, skills, workflows and MCP servers.
+on:
+  push:
+    branches: [main]
+    paths: ["agents/**", "skills/**", "workflows/**", "mcp/**"]
+  workflow_dispatch:
+
+jobs:
+  notify:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Trigger portfolio deploy
+        env:
+          GH_TOKEN: ${{ secrets.PORTFOLIO_DISPATCH_TOKEN }}
+        run: gh api repos/PlatypusIV/portfolio_page/dispatches -f event_type=ai-tooling-updated
